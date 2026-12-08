@@ -24,7 +24,7 @@
 
 ## 📢 Let's Connect!
 
-▶ Support: Join our [Discord](https://discord.gg/J9kVfvAYeH)  
+▶ Support: Join our [Discord](https://discord.gg/tZcZuCazX2)  
 📧 Business Inquiries: [info@northdeltastudio.co.uk](mailto:info@northdeltastudio.co.uk)  
 
 ---
